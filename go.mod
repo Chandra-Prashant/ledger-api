@@ -1,0 +1,5 @@
+module github.com/Chandra-Prashant/ledger-api
+
+go 1.24
+
+require github.com/lib/pq v1.12.3
